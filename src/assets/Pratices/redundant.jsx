@@ -1,23 +1,19 @@
-import { useState } from 'react';
+import { useState } from "react";
 import Mirror from "../../mirror";
 
-  const [color,setColor] = useState('#FF0000');
-  console.log(color);
+const Redundant = () => {
   
-
-  function handleChangeColorPrevnt(){
-    setColor('#000')
+  const [color, setColor] = useState("#FF0000");
+  function handleChangeColorPrevent() {
+    setColor("#000");
   }
 
-
-const redundant = () => {
-    return (
-        <div>
-            
-        <Mirror messageColor={color}></Mirror>
-        <button onClick={handleChangeColorPrevnt}>Form Child</button>
-        </div>
-    );
+  return (
+    <div>
+      <Mirror messageColor={color} />
+      <button onClick={handleChangeColorPrevent}>Form Child</button>
+    </div>
+  );
 };
 
-export default redundant;
+export default Redundant;
